@@ -1,54 +1,155 @@
-<h3 align="center">Hai! This My Another Account of <a href="https://github.com/HaiPigGi" target="_blank">HaiPigGi</a></h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&text=Hello!&height=100&section=header"/>
-</p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7AA2F7,100:BB9AF7&height=180&section=header&text=Hi%2C%20I%27m%20Leos&fontSize=44&fontColor=ffffff&fontAlignY=36" alt="Hi, I'm Leos" />
 
-<h1 align="center">
-  Let's Connect and have a Chat!💬
-</h1>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Full-stack%20web%20developer;Laravel%20and%20Vue%2C%20Go%20and%20React;Android%20apps%20with%20Kotlin;Self-hosting%20on%20Linux%20and%20Docker;Coffee%20first%2C%20code%20second" alt="Full-stack web developer working with Laravel, Vue, Go, React and Kotlin" />
 
-<p align="center">
-</p>
-</p>
+<a href="https://github.com/HaiPigGi"><img src="https://img.shields.io/badge/Other_account-HaiPigGi-7AA2F7?style=for-the-badge&logo=github&logoColor=white" alt="Other account: HaiPigGi" /></a> <a href="https://github.com/StackOverfloweds?tab=followers"><img src="https://img.shields.io/github/followers/StackOverfloweds?style=for-the-badge&logo=github&logoColor=white&color=BB9AF7" alt="GitHub followers" /></a> <img src="https://komarev.com/ghpvc/?username=StackOverfloweds&style=for-the-badge&color=7AA2F7" alt="Profile views" />
 
+</div>
 
+## About me
 
-- 🔭 I’m currently working from Another Planet 
+- 🔭 Building web apps with **Laravel + Vue**, and services and bots in **Go**
+- 📱 Making Android apps with **Kotlin** and **Jetpack Compose**
+- 🖥️ Running my own Linux server with **Nginx**, **Tailscale** and **Cloudflare Tunnel**
+- 🗂️ My earlier projects are on my other account, [**HaiPigGi**](https://github.com/HaiPigGi)
+- 🪐 Currently working from another planet
+- ⚡ Don't forget your coffee before coding
 
-- 🌱 I’m currently learning **I Learning Many Language Programming Like PHP, Python, Goo, Javascript And Also i Basicly Learning Java**
+## Featured projects
 
-- 👨‍💻 All of my projects are available at (GitHub : https://github.com/HaiPigGi || https://github.com/StackOverfloweds )
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- 📫 How to reach me **leonardobryan32@gmail.com || bryangithub32@gmail.com**
+### [indodax-safe-mode-bot](https://github.com/StackOverfloweds/indodax-safe-mode-bot)
 
-- ⚡ Fun fact **Dont Forget Your Coffee Before Coding**
+Spot trading bot for the Indodax exchange that puts capital protection first. Runs in simulation mode by default.
 
+`Go` `Python` `TensorFlow`
 
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-<!-- BLOG-POST-LIST:END -->
+</td>
+<td width="50%" valign="top">
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://kaggle.com/anjaybetul" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="anjaybetul" height="30" width="40" />
-  </a>
-  <a href="https://fb.com/leobry" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="leobry" height="30" width="40" />
-  </a>
-  <a href="https://instagram.com/looyaaa__" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="looyaaa__" height="30" width="40" />
-  </a>
-  <a href="https://www.tiktok.com/ajazuu" target="_blank">
-    <img align="center" src="https://img.icons8.com/?size=100&id=vXmXtbBOhqh2&format=png" alt="@ajazuu" height="30" width="40" />
-  </a>
-</p>
+### [indodax-safe-mode-dashboard](https://github.com/StackOverfloweds/indodax-safe-mode-dashboard)
 
+Web dashboard that shows the bot's decisions live, along with the reasoning behind them.
 
-<h3 align="left">Languages and Tools:</h3>
-</a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://bulma.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/gilbarbara/logos/804dc257b59e144eaca5bc6ffd16949752c6f789/logos/bulma.svg" alt="bulma" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://codeigniter.com" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" alt="codeigniter" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>  <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <a href="https://www.oracle.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="oracle" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> 
+`TypeScript` `React` `Vite`
 
-<br><br>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=StackOverfloweds&" alt="StackOverfloweds" /></p>
+### [MotionWall-App](https://github.com/StackOverfloweds/MotionWall-App)
+
+Android app that turns your own MP4 videos into live wallpapers.
+
+`Kotlin` `Jetpack Compose` `Media3`
+
+</td>
+<td width="50%" valign="top">
+
+### [marketplace-katering-api](https://github.com/StackOverfloweds/marketplace-katering-api)
+
+REST API for a catering marketplace: menus, orders and invoices. The [Vue frontend](https://github.com/StackOverfloweds/marketplace-katering-web) lives in its own repo.
+
+`Laravel` `PostgreSQL` `JWT`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [MAUT-PhoneRank](https://github.com/StackOverfloweds/MAUT-PhoneRank)
+
+Decision support system that ranks gaming phones with Multi-Attribute Utility Theory.
+
+`Go` `Fiber` `PostgreSQL`
+
+</td>
+<td width="50%" valign="top">
+
+### [ONE_SIM_PUBS-SUBS](https://github.com/StackOverfloweds/ONE_SIM_PUBS-SUBS)
+
+Publish-subscribe messaging for delay-tolerant networks, built on The ONE Simulator.
+
+`Java` `Gradle` `DTN`
+
+</td>
+</tr>
+</table>
+
+## Languages and tools
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=php,go,js,ts,java,kotlin,python,bash,html,css,sass&perline=12" alt="PHP, Go, JavaScript, TypeScript, Java, Kotlin, Python, Bash, HTML, CSS, Sass" />
+
+**Frontend and mobile**
+
+<img src="https://skillicons.dev/icons?i=vue,react,nextjs,pinia,tailwind,bootstrap,threejs,vite,androidstudio&perline=12" alt="Vue, React, Next.js, Pinia, Tailwind CSS, Bootstrap, Three.js, Vite, Android Studio" />
+
+<img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" /> <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" /> <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=flat-square&logo=inertia&logoColor=white" alt="Inertia.js" /> <img src="https://img.shields.io/badge/Alpine.js-2D3441?style=flat-square&logo=alpinedotjs&logoColor=white" alt="Alpine.js" /> <img src="https://img.shields.io/badge/Bulma-00D1B2?style=flat-square&logo=bulma&logoColor=white" alt="Bulma" />
+
+**Backend**
+
+<img src="https://skillicons.dev/icons?i=laravel,nodejs,express,spring,flask,graphql&perline=12" alt="Laravel, Node.js, Express, Spring Boot, Flask, GraphQL" />
+
+<img src="https://img.shields.io/badge/Go%20Fiber-00ACD7?style=flat-square&logo=go&logoColor=white" alt="Go Fiber" /> <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" /> <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white" alt="CodeIgniter" /> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" /> <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white" alt="Stripe" />
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis,mongodb&perline=12" alt="PostgreSQL, MySQL, SQLite, Redis, MongoDB" />
+
+<img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" /> <img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS" />
+
+**Data and machine learning**
+
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv&perline=12" alt="TensorFlow, scikit-learn, OpenCV" />
+
+<img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" /> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" /> <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /> <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" /> <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white" alt="Seaborn" /> <img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white" alt="YOLO" />
+
+**DevOps and tooling**
+
+<img src="https://skillicons.dev/icons?i=linux,docker,nginx,githubactions,cloudflare,git,github,gradle,maven,postman,figma,vitest&perline=12" alt="Linux, Docker, Nginx, GitHub Actions, Cloudflare, Git, GitHub, Gradle, Maven, Postman, Figma, Vitest" />
+
+<img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale" /> <img src="https://img.shields.io/badge/PHPUnit-3C9CD7?style=flat-square&logo=php&logoColor=white" alt="PHPUnit" /> <img src="https://img.shields.io/badge/DBeaver-382923?style=flat-square&logo=dbeaver&logoColor=white" alt="DBeaver" /> <img src="https://img.shields.io/badge/GNS3-2C7BB6?style=flat-square&logo=cisco&logoColor=white" alt="GNS3" />
+
+<details>
+<summary>Also explored</summary>
+<br />
+
+<img src="https://skillicons.dev/icons?i=swift,firebase,ps&perline=12" alt="Swift, Firebase, Photoshop" />
+
+<img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square" alt="Oracle" /> <img src="https://img.shields.io/badge/CanvasJS-2F7ED8?style=flat-square" alt="CanvasJS" />
+
+</details>
+
+## GitHub stats
+
+<div align="center">
+
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=StackOverfloweds&theme=tokyonight" alt="Contribution summary" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=StackOverfloweds&theme=tokyonight" alt="Top languages by repository" /> <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=StackOverfloweds&theme=tokyonight" alt="GitHub stats" />
+
+<img src="https://streak-stats.demolab.com/?user=StackOverfloweds&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=StackOverfloweds&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+
+</div>
+
+## Let's connect
+
+<div align="center">
+
+📫 [leonardobryan32@gmail.com](mailto:leonardobryan32@gmail.com) · [bryangithub32@gmail.com](mailto:bryangithub32@gmail.com)
+
+<a href="https://instagram.com/looyaaa__"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a> <a href="https://www.tiktok.com/@ajazuu"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a> <a href="https://fb.com/leobry"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a> <a href="https://kaggle.com/anjaybetul"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BB9AF7,100:7AA2F7&height=100&section=footer" alt="" />
+
+</div>
